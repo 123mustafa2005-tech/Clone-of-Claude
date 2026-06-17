@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tiempos+Headline:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Fallback serif for Tiempos -->
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════ -->
+  <header class="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo">
+        <svg class="nav-logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M23.7 8.5c-3.06-3.06-7.88-3.31-11.25-.56L5.97 13.1c-2.86 2.35-3.67 6.38-1.91 9.67l.34.64c.19.35.59.52.96.41l1.98-.58c.47-.14.74-.63.6-1.1l-.04-.15a2.9 2.9 0 0 1 .7-2.88l6.65-6.65a2.9 2.9 0 0 1 4.1 0 2.9 2.9 0 0 1 0 4.1l-3.79 3.79a.48.48 0 0 0-.1.52c.41.99.52 2.09.28 3.15l-.04.19a.48.48 0 0 0 .8.44l6.57-6.57c3.06-3.06 3.06-8.02 0-11.08Z" fill="currentColor"/>
+          <path d="M8.3 23.5c.15.16.29.32.43.49l-.43-.49Zm-.98-1.39.24.4-.24-.4ZM9.66 24.75l3.79-3.79a.48.48 0 0 0 .1-.52 5.8 5.8 0 0 1-.28-3.15l.04-.19a.48.48 0 0 0-.8-.44l-6.57 6.57c-3.06 3.06-3.06 8.02 0 11.08 3.06 3.06 7.88 3.31 11.25.56l6.65-5.14c2.86-2.35 3.67-6.38 1.91-9.67l-.34-.64a.96.96 0 0 0-.96-.41l-1.98.58c-.47.14-.74.63-.6 1.1l.04.15a2.9 2.9 0 0 1-.7 2.88l-6.65 6.65a2.9 2.9 0 0 1-4.1 0 2.9 2.9 0 0 1 0-4.1Z" fill="currentColor" opacity="0.45"/>
+        </svg>
+        <span class="nav-logo-text">Claude</span>
+      </a>
+
+      <!-- Nav links -->
+      <nav class="nav-links">
+        <a href="#" class="nav-link">Meet Claude <svg class="chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#" class="nav-link">Platform <svg class="chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#" class="nav-link">Solutions <svg class="chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#" class="nav-link">Pricing <svg class="chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#" class="nav-link">Resources <svg class="chevron" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </nav>
+
+      <!-- CTA buttons -->
+      <div class="nav-ctas">
+        <a href="#" class="btn-outline">Contact sales</a>
+        <a href="#" class="btn-dark">Try Claude</a>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <main class="hero">
+    <div class="hero-inner">
+
+      <!-- Left: headline + signup form -->
+      <div class="hero-left">
+        <h1 class="hero-headline">Make anything<br>with Claude</h1>
+        <p class="hero-sub">Create prototypes, slides, and websites just by<br>describing what you need.</p>
+
+        <!-- Sign-in card -->
+        <div class="signin-card">
+          <!-- New badge -->
+          <div class="badge-row">
+            <span class="badge-new">New</span>
+            <span class="badge-text">Claude Design: available for Pro and Max plans</span>
+          </div>
+
+          <!-- Google -->
+          <button class="oauth-btn" id="btn-google">
+            <svg class="oauth-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+            Continue with Google
+          </button>
+
+          <!-- OR -->
+          <div class="or-row"><span class="or-text">OR</span></div>
+
+          <!-- Email -->
+          <input class="email-input" type="email" placeholder="Enter your email" />
+        </div>
+      </div>
+
+      <!-- Right: product screenshot mock -->
+      <div class="hero-right">
+        <div class="product-mock">
+          <!-- Top bar -->
+          <div class="mock-topbar">
+            <div class="mock-tabs">
+              <button class="mock-tab active">Tweaks</button>
+              <button class="mock-tab">
+                <svg viewBox="0 0 16 16" fill="none" width="14" height="14"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M8 5v3l2 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Comment
+              </button>
+            </div>
+          </div>
+
+          <!-- Screenshot area -->
+          <div class="mock-screen">
+            <!-- Globe visualization placeholder -->
+            <div class="mock-globe">
+              <div class="globe-glow"></div>
+              <svg class="globe-svg" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+                <!-- Dark background -->
+                <rect width="400" height="260" fill="#0a0e1a"/>
+                <!-- Grid lines -->
+                <ellipse cx="200" cy="130" rx="160" ry="110" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="200" cy="130" rx="120" ry="110" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.4"/>
+                <ellipse cx="200" cy="130" rx="80" ry="110" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.4"/>
+                <ellipse cx="200" cy="130" rx="40" ry="110" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.4"/>
+                <line x1="40" y1="130" x2="360" y2="130" stroke="#1e3a5f" stroke-width="0.5" opacity="0.6"/>
+                <line x1="200" y1="20" x2="200" y2="240" stroke="#1e3a5f" stroke-width="0.5" opacity="0.4"/>
+                <!-- Horizontal latitude lines -->
+                <path d="M 60 80 Q 200 65 340 80" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.5"/>
+                <path d="M 50 105 Q 200 92 350 105" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.5"/>
+                <path d="M 50 155 Q 200 168 350 155" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.5"/>
+                <path d="M 60 180 Q 200 193 340 180" fill="none" stroke="#1e3a5f" stroke-width="0.5" opacity="0.5"/>
+                <!-- Glow lines -->
+                <path d="M 100 200 Q 200 120 320 90" fill="none" stroke="#00d4ff" stroke-width="1.5" opacity="0.7" stroke-dasharray="4 2"/>
+                <path d="M 80 150 Q 200 100 350 130" fill="none" stroke="#00aaff" stroke-width="1" opacity="0.5" stroke-dasharray="3 3"/>
+                <!-- Dots -->
+                <circle cx="310" cy="92" r="3" fill="#00d4ff" opacity="0.9"/>
+                <circle cx="150" cy="110" r="2.5" fill="#00aaff" opacity="0.8"/>
+                <circle cx="240" cy="145" r="2" fill="#0077ff" opacity="0.7"/>
+                <circle cx="180" cy="175" r="2" fill="#00d4ff" opacity="0.6"/>
+                <!-- Glow effect -->
+                <ellipse cx="200" cy="200" rx="180" ry="40" fill="#003366" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <!-- Floating dialog -->
+            <div class="mock-dialog">
+              <p class="mock-dialog-hint">Ask Claude to add tweakable sliders or options</p>
+              <div class="mock-dialog-input">Add controls for the globe and options to see different breakpoints</div>
+              <div class="mock-dialog-actions">
+                <button class="mock-btn-cancel">Cancel</button>
+                <button class="mock-btn-send">Send</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <!-- Top: logo + columns -->
+      <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <svg class="footer-logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M23.7 8.5c-3.06-3.06-7.88-3.31-11.25-.56L5.97 13.1c-2.86 2.35-3.67 6.38-1.91 9.67l.34.64c.19.35.59.52.96.41l1.98-.58c.47-.14.74-.63.6-1.1l-.04-.15a2.9 2.9 0 0 1 .7-2.88l6.65-6.65a2.9 2.9 0 0 1 4.1 0 2.9 2.9 0 0 1 0 4.1l-3.79 3.79a.48.48 0 0 0-.1.52c.41.99.52 2.09.28 3.15l-.04.19a.48.48 0 0 0 .8.44l6.57-6.57c3.06-3.06 3.06-8.02 0-11.08Z" fill="currentColor"/>
+              <path d="M8.3 23.5c.15.16.29.32.43.49l-.43-.49Zm-.98-1.39.24.4-.24-.4ZM9.66 24.75l3.79-3.79a.48.48 0 0 0 .1-.52 5.8 5.8 0 0 1-.28-3.15l.04-.19a.48.48 0 0 0-.8-.44l-6.57 6.57c-3.06 3.06-3.06 8.02 0 11.08 3.06 3.06 7.88 3.31 11.25.56l6.65-5.14c2.86-2.35 3.67-6.38 1.91-9.67l-.34-.64a.96.96 0 0 0-.96-.41l-1.98.58c-.47.14-.74.63-.6 1.1l.04.15a2.9 2.9 0 0 1-.7 2.88l-6.65 6.65a2.9 2.9 0 0 1-4.1 0 2.9 2.9 0 0 1 0-4.1Z" fill="currentColor" opacity="0.45"/>
+            </svg>
+            <span>Claude</span>
+          </a>
+        </div>
+
+        <!-- Columns -->
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Claude</h4>
+            <ul>
+              <li><a href="#">Overview</a></li>
+              <li><a href="#">Claude for individuals</a></li>
+              <li><a href="#">Claude for business</a></li>
+              <li><a href="#">Claude for enterprises</a></li>
+              <li><a href="#">Download the app</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Platform</h4>
+            <ul>
+              <li><a href="#">Overview</a></li>
+              <li><a href="#">Pricing</a></li>
+              <li><a href="#">Developer docs</a></li>
+              <li><a href="#">Claude in Slack</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Solutions</h4>
+            <ul>
+              <li><a href="#">Coding</a></li>
+              <li><a href="#">Customer support</a></li>
+              <li><a href="#">Research and analysis</a></li>
+              <li><a href="#">Vision</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Learn</h4>
+            <ul>
+              <li><a href="#">Case studies</a></li>
+              <li><a href="#">Research</a></li>
+              <li><a href="#">Customers</a></li>
+              <li><a href="#">Prompt library</a></li>
+              <li><a href="#">Engineering blog</a></li>
+              <li><a href="#">News</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Anthropic</h4>
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <span class="footer-copy">© 2025 Anthropic</span>
+        </div>
+        <div class="footer-bottom-right">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of service</a>
+          <a href="#">Usage policy</a>
+          <a href="#">Responsible disclosure policy</a>
+          <!-- Social icons -->
+          <div class="footer-socials">
+            <!-- X / Twitter -->
+            <a href="#" class="social-icon" aria-label="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
